@@ -1,0 +1,13 @@
+# Windows / Office temp
+Thumbs.db
+Desktop.ini
+~$*
+
+# Editors
+.vscode/
+.idea/
+
+# Local downloads / audio cache
+*.mp3
+*.zip
+downloads/
